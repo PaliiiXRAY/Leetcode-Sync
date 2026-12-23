@@ -1,1 +1,605 @@
-{"leetcode":{"easy":18,"hard":3,"medium":32,"shas":{"0206-reverse-linked-list":{"0206-reverse-linked-list.cpp":"21acd0b1cbe6b35e1c7fda97e898afb057b4593a","README.md":"d0e5a229257a811c50c7bcd689b492fe0a4082d2","difficulty":"easy"},"README.md":{"":"fba614981b94ae88ad502e045d86716d4d94e6e2"},"0237-delete-node-in-a-linked-list":{"0237-delete-node-in-a-linked-list.cpp":"e5cb3221dbd7c72404f2468579d495d5922df167","README.md":"fe2ffb5ca7fce0c9923920489a384fd962200134","difficulty":"medium"},"stats.json":{"":"f55ab382174094bf5b314c11cc9fc623c01a528b"},"0203-remove-linked-list-elements":{"0203-remove-linked-list-elements.cpp":"7298aef11a73ac217e4593caf0fc84ca80dfa5b0","README.md":"32c17f5c1929b5f3af1e58be0b0fb3f01a18bbb8","difficulty":"easy"},"2095-delete-the-middle-node-of-a-linked-list":{"2095-delete-the-middle-node-of-a-linked-list.cpp":"46a27d79ece9f6897ee029e8926fd916fe7244d9","README.md":"c16c8af108b049c03e0c79815f4a5a3b53ea5e48","difficulty":"medium"},"0328-odd-even-linked-list":{"0328-odd-even-linked-list.cpp":"9ad29213000cb631b9a13d0956c766de7a455e32","README.md":"6e8419bdb07dd5aff28612281f8e77d099e4e75c","difficulty":"medium"},"0234-palindrome-linked-list":{"0234-palindrome-linked-list.cpp":"ed5f2d550001bee7fb60d9699c168354413ea1b6","README.md":"7576eb79ebdcea463cbb12a37b2b7d59b7d2bcaa","difficulty":"easy"},"0056-merge-intervals":{"0056-merge-intervals.cpp":"478b2870508e0040166c58c7be899c8305ba1363","README.md":"8cf331488d86b83f954cff2a96d24afe33363f20","difficulty":"medium"},"0038-count-and-say":{"0038-count-and-say.cpp":"f7459b8fe9704ba6593287617d1a0f3026e56aa0","README.md":"7e7c606e8b5e9e24f32fd732d747a5e9281a8977","difficulty":"medium"},"3014-minimum-number-of-pushes-to-type-word-i":{"3014-minimum-number-of-pushes-to-type-word-i.cpp":"b8618dc62c68cd9b9ef2e65feb69bd9dd0c28655","README.md":"934a0eed10b4c43f06635b0298a9d664ebfaa31d","difficulty":"easy"},"0877-stone-game":{"0877-stone-game.cpp":"d6af230485be9c834fdde3a448d97c74933b53fc","README.md":"0a543bf1888e72fcb685396cb9660de4693575b0","difficulty":"medium"},"2236-root-equals-sum-of-children":{"2236-root-equals-sum-of-children.cpp":"f9928150f7bda56ff852bf5764f2906fa9e252fa","README.md":"5acf3c52b78861fa2902400b7fafed0c6da0f7c0","difficulty":"easy"},"0104-maximum-depth-of-binary-tree":{"0104-maximum-depth-of-binary-tree.cpp":"88641fb17ab389a883dfbdb5892d8b26236486db","README.md":"3e88d40eac7067a0b69cceb90c76020b6f152ae0","difficulty":"easy"},"0700-search-in-a-binary-search-tree":{"0700-search-in-a-binary-search-tree.cpp":"722e9db72fe40cad21374bcc0e34e50d56079d33","README.md":"0ebb87b67c966c7015765bd0dd9990eb6353574f","difficulty":"easy"},"0236-lowest-common-ancestor-of-a-binary-tree":{"0236-lowest-common-ancestor-of-a-binary-tree.cpp":"87f75a2fabc730b65e12e86614de50c8ce7fb889","README.md":"2e410057370d1340e00c05396cfa7ccd934457ff","difficulty":"medium"},"3731-find-missing-elements":{"3731-find-missing-elements.cpp":"c734cbe83a258100ad59e694972b3168ac1b2c71","README.md":"534069e30225b15f16b1e42d12820723a0d64ffd","difficulty":"easy"},"0992-subarrays-with-k-different-integers":{"0992-subarrays-with-k-different-integers.cpp":"de2da96b6e7ec8e71fd4d4651cb4039bf04966ff","README.md":"d2ebd7428506a2c60be65acdb993a591fc2f38a7","difficulty":"hard"},"0042-trapping-rain-water":{"0042-trapping-rain-water.cpp":"4881004493a7b3303bd9978c4e38d3bf7c10bc3b","README.md":"af4c5d440c5be9208c556eb70226423ebf0d23a4","difficulty":"hard"},"0094-binary-tree-inorder-traversal":{"0094-binary-tree-inorder-traversal.cpp":"391e8e740e321192eb7d71c3b4e19c53b780040f","README.md":"bd34dc7858ef18ca0298bb98d645a48123cf98b8","difficulty":"easy"},"0096-unique-binary-search-trees":{"0096-unique-binary-search-trees.cpp":"ae1192bdd5d9272ac433956702fcacb8f1002185","README.md":"8ee2d18f5564f93aeab01f90bbeb151ac196a700","difficulty":"medium"},"0496-next-greater-element-i":{"0496-next-greater-element-i.cpp":"b6a2d06821b0b60ba13ecfbb12912f14e5a4626c","README.md":"8bccff043f20feba013677a8474ee19c2369922f","difficulty":"easy"},"0102-binary-tree-level-order-traversal":{"0102-binary-tree-level-order-traversal.cpp":"80afdc186c7b4739ec3dd8b38f2b983465c9a397","README.md":"01b65fdfcb1f1937ab9e22e5e3338d581c1423eb","difficulty":"medium"},"0098-validate-binary-search-tree":{"0098-validate-binary-search-tree.cpp":"07da95070692e321264a881df38883069969aa62","README.md":"d40a2952be93886e2482e3e8f3a5de83184fd98c","difficulty":"medium"},"0107-binary-tree-level-order-traversal-ii":{"0107-binary-tree-level-order-traversal-ii.cpp":"14c74dff29c18f3b17a559cb8318b2bcfc779084","README.md":"19e5c63e3d048778c7c65943bcec247adaad1d21","difficulty":"medium"},"0225-implement-stack-using-queues":{"0225-implement-stack-using-queues.cpp":"734470982252205161568e89410bf00494b0246b","README.md":"b654d8365893c74fe70f24041bb5a9545bcd8d9e","difficulty":"easy"},"0099-recover-binary-search-tree":{"0099-recover-binary-search-tree.cpp":"75970dbca65c629cc09ae81b37b23bb0feab8c59","README.md":"607841ccb074dcc3ed1c4c6c3c15730c82cd0bab","difficulty":"medium"},"0429-n-ary-tree-level-order-traversal":{"0429-n-ary-tree-level-order-traversal.cpp":"7b2a1aa1c9f94c990de6a0f96e7eb692d51d49d6","README.md":"890ff88993fb9951f01383765c353817ce5e77eb","difficulty":"medium"},"0239-sliding-window-maximum":{"0239-sliding-window-maximum.cpp":"577e2181327191c98dd29b2632a593152a3986ad","README.md":"e74bbc2d7db3a76d550412775d2638076c85fdea","difficulty":"hard"},"0146-lru-cache":{"0146-lru-cache.cpp":"95d0143f1f73b431f7ad325eae760e6cd7364208","README.md":"78d8cda26202d31a421edf66e6ee48900155ec1f","difficulty":"medium"},"0355-design-twitter":{"0355-design-twitter.cpp":"12e567e05e875e0b665cfae38303ff5fac2658a3","README.md":"4e5ba628bf7298884bb1519db5a5939db3e19d56","difficulty":"medium"},"3090-maximum-length-substring-with-two-occurrences":{"3090-maximum-length-substring-with-two-occurrences.cpp":"3783e766a53227d475604e0945dc35c69d0ffc23","README.md":"0f0fbb496b93b6cd19a6bd61cdbb23856fff28f8","difficulty":"easy"},"0103-binary-tree-zigzag-level-order-traversal":{"0103-binary-tree-zigzag-level-order-traversal.cpp":"812f6a12e74c41ff4c7d29ffbdd122cb6543475a","README.md":"fcd20aa2bad60f78f450527d135d90bfbc83d83a","difficulty":"medium"},"0637-average-of-levels-in-binary-tree":{"0637-average-of-levels-in-binary-tree.cpp":"96473de7409c72c47c1191552ada4607624311c6","README.md":"aaa6ac767f5432694c7fb7c1db70135c1c177dc8","difficulty":"easy"},"2415-reverse-odd-levels-of-binary-tree":{"2415-reverse-odd-levels-of-binary-tree.cpp":"6236cfc5911166e61e4b5efbb1f5e080db00a5bd","README.md":"b5dd3a112647e1f67446439450d976d26fc3c5a0","difficulty":"medium"},"0128-longest-consecutive-sequence":{"0128-longest-consecutive-sequence.cpp":"e709c313172be01091c16f67b4e92cad9c472794","README.md":"bc9f29c64becd6a215a5f4d2dfc5724230985721","difficulty":"medium"},"0322-coin-change":{"0322-coin-change.cpp":"ff1dc2179bce7b7808853b93d8d6b40119889b9a","README.md":"f31f965b5eeabbbf18769728b85c63ea3fae1f53","difficulty":"medium"},"0204-count-primes":{"0204-count-primes.cpp":"4cd05923544b69c431ed4e7729ee42d2428bb6a1","README.md":"033a1d671b5737c97c32e55e649d56419e87aead","difficulty":"medium"},"0050-powx-n":{"0050-powx-n.cpp":"a73d75cb6b68f708e723c76ddbd0fd25c9f88405","README.md":"0e37c798735e04506df424847346f2955d3126fc","difficulty":"medium"},"1979-find-greatest-common-divisor-of-array":{"1979-find-greatest-common-divisor-of-array.cpp":"54850f1cfd45ab9bb8ca89dba280014464b2e12c","README.md":"19470a2e480a449465db851aa8909f7da11b2a51","difficulty":"easy"},"3471-find-the-largest-almost-missing-integer":{"3471-find-the-largest-almost-missing-integer.cpp":"22a00028ababc5688c3c4b5173849144ad326596","README.md":"893c420216565a04e589bea9cfeb179be1d99cbf","difficulty":"easy"},"3702-longest-subsequence-with-non-zero-bitwise-xor":{"3702-longest-subsequence-with-non-zero-bitwise-xor.cpp":"25a8eb86d1110b0e87aaa0660a4078b098a3fcb7","README.md":"7060a1485f318dbde0f30e7ea4d5d71d54d3f5a8","difficulty":"medium"},"0213-house-robber-ii":{"0213-house-robber-ii.cpp":"539b2f51b1decabe0f2a6193db269d8b07e5442d","README.md":"e45c4fa04051a71565b17a37248a3c8cb2440288","difficulty":"medium"},"0875-koko-eating-bananas":{"0875-koko-eating-bananas.cpp":"faad66591c94ce710e380a7b76d87415877daa32","README.md":"4fc2146d72b5c83fe9ec4f29cd87039fd510316e","difficulty":"medium"},"0072-edit-distance":{"0072-edit-distance.cpp":"aa21f7dd3f09e185b008fc85da23b87a7732a2e4","README.md":"c25dd5414cbb0151b8a7bd7c68bddba17eb7a736","difficulty":"medium"},"0070-climbing-stairs":{"0070-climbing-stairs.cpp":"450e62f834253fd9f67354b1f623948c48317dd9","README.md":"0c597685f700179382f33b96e37d1288b8252318","difficulty":"easy"},"0062-unique-paths":{"0062-unique-paths.cpp":"c9a76e18b777c26ba2e8245e72b543f39e6b4f9e","README.md":"b676820715691b3472b9749889dbf60309e0f260","difficulty":"medium"},"0063-unique-paths-ii":{"0063-unique-paths-ii.cpp":"76e955e7aba238d43098ed87214dbaf5327d6c6e","README.md":"2b02424a57e698cea22bc562b9c128698181b280","difficulty":"medium"},"0416-partition-equal-subset-sum":{"0416-partition-equal-subset-sum.cpp":"4570e2d16ffbf61def6783a476e27f091d3137e5","README.md":"6928b40440620e801ec73179b91d2c09a25e3f70","difficulty":"medium"},"0698-partition-to-k-equal-sum-subsets":{"0698-partition-to-k-equal-sum-subsets.cpp":"7df2241c9a32dfe56f4f107f1b62c8c99e17571f","README.md":"2f63cd73ccde63aa04e7186b0eff9407bf92d644","difficulty":"medium"},"0347-top-k-frequent-elements":{"0347-top-k-frequent-elements.cpp":"6f4d4f81c0b51032470a85e7be368b05f4a70d96","README.md":"4e6dc5145dd18f7c1358b1d91339f332d396e8bc","difficulty":"medium"},"1046-last-stone-weight":{"1046-last-stone-weight.cpp":"0da02bd9c0e7fccbd714865ce7ca815a1f60c373","README.md":"ff882a360dd87cf3d6e4115a6640ef978f868bcc","difficulty":"easy"},"0263-ugly-number":{"0263-ugly-number.cpp":"47b2d409a02a338ec720436715061ef9f3319063","README.md":"26077b4803e2f8bb5b2148273e8a195b96dcb128","difficulty":"easy"},"0743-network-delay-time":{"0743-network-delay-time.cpp":"e08448fe518a8a5d13c93a6462c4a2ce5ac9db8a","README.md":"fd89115d0b20b127a43acce717630a968579aa4c","difficulty":"medium"},"0518-coin-change-ii":{"0518-coin-change-ii.cpp":"fc655b17ef963e60b700f60a172a43edfc73a1fb","README.md":"e5610127c63111368fc02cb6b7ade004c1be465f","difficulty":"medium"}},"solved":53}}
+{
+  "leetcode": {
+    "easy": 36,
+    "medium": 67,
+    "hard": 9,
+    "solved": 112,
+    "shas": {
+      "leetcode/easy/0066-plus-one": {
+        "difficulty": "easy",
+        "Notes.md": "86728e6788ea20a9d1e5c806c90c3cac0cd09589",
+        "README.md": "a9ae8639079691a088faa3c10260679741873521",
+        "solution.cpp": "a75566fe01290faa049afcfc1d95613c410f652b"
+      },
+      "leetcode/easy/0070-climbing-stairs": {
+        "difficulty": "easy",
+        "README.md": "ff23edd88632eb27fb09eb007261e5642eab4817",
+        "solution.cpp": "0143c30f5b76509486410c607f23b4e9117da8b3"
+      },
+      "leetcode/easy/0094-binary-tree-inorder-traversal": {
+        "difficulty": "easy",
+        "README.md": "c4d8cb97df7c57870c65fcababcc8bcd98bf41fd",
+        "solution.cpp": "f19bb41b113b70b53c2cbe92e63f8bdf5eb0ad8b"
+      },
+      "leetcode/easy/0100-same-tree": {
+        "difficulty": "easy",
+        "Notes.md": "e99b088d498229762a6b9724fde501ffbf1b9ef3",
+        "README.md": "3291bbcfacb8db62fa928644b0ab181da2af56e1",
+        "solution.cpp": "688b2692710965d9252e1776b71ab3eb0dc70a62"
+      },
+      "leetcode/easy/0101-symmetric-tree": {
+        "difficulty": "easy",
+        "Notes.md": "bb0179d90284b600dd754a36ad8992bfe52c279e",
+        "README.md": "951ed108730403889940f00401ed4dd62bd87d28",
+        "solution.cpp": "66b8a9ba825167151ebeb7076889eccc86baa407"
+      },
+      "leetcode/easy/0104-maximum-depth-of-binary-tree": {
+        "difficulty": "easy",
+        "Notes.md": "be5cb30fbdc4c83f0ea7701762544ca56ca34604",
+        "README.md": "deba384a39f7a191ebc63a68e4e94795c4db2bed",
+        "solution.cpp": "3ce28f6f96b36e3a00713c424030dc5d5ece5259",
+        "solution_alt1.cpp": "76723234acf71005f2b1dc22b9b186e797441804"
+      },
+      "leetcode/easy/0111-minimum-depth-of-binary-tree": {
+        "difficulty": "easy",
+        "Notes.md": "1133e6d7d2f1cff42a560f352a2e2bdebe6d9977",
+        "README.md": "ea7f4f644b9c10382d0eb766a04bdc87ea386ee3",
+        "solution.cpp": "9c192248f452c160d3db91b8df01a69851422cff"
+      },
+      "leetcode/easy/0112-path-sum": {
+        "difficulty": "easy",
+        "Notes.md": "aacfd03b0bec96d9406f07ec712dec149a892b88",
+        "README.md": "88478c6f6814dd9288c533dbbbb0b86b1a395f06",
+        "solution.cpp": "8b0e125455987f3d8eb5404364e3573fc2551c98"
+      },
+      "leetcode/easy/0141-linked-list-cycle": {
+        "difficulty": "easy",
+        "Notes.md": "a446edd895455dbeeee8679f92f0f0f21e8cabec",
+        "README.md": "68edf9f8156ef7e037940b11d2c26fd97bb28394",
+        "solution.cpp": "85aebe62831e6a2c7adf1e48c0518422c35be5b4"
+      },
+      "leetcode/easy/0144-binary-tree-preorder-traversal": {
+        "difficulty": "easy",
+        "README.md": "7f753ffc093ae1e076a382593d6dbbd1b034a1f5",
+        "solution.cpp": "84a622be71e56c0e06314751e8095e5effb68664"
+      },
+      "leetcode/easy/0145-binary-tree-postorder-traversal": {
+        "difficulty": "easy",
+        "Notes.md": "460d3634c38c79544979b2e228b9b8c1b096dd02",
+        "README.md": "318d17cf61bcc2fb2f3db3e1452dd4bb5db1560d",
+        "solution.cpp": "df8573b1060cbbc7e93670c7f9386bd698a7d075"
+      },
+      "leetcode/easy/0203-remove-linked-list-elements": {
+        "difficulty": "easy",
+        "README.md": "ba0e896e3e0cd8044d9ee963ef2031cd0a778414",
+        "solution.cpp": "c780f377278f46073a70bb75a46c81b79e92f35c"
+      },
+      "leetcode/easy/0206-reverse-linked-list": {
+        "difficulty": "easy",
+        "Notes.md": "8716ae862bccaae052bc787d7c402b169a32a7a8",
+        "README.md": "0ad54355fad5c9b903969d78c7f6b55816e70643",
+        "solution.cpp": "2f4063eb8ce839dafceafb6faba4da13adcf1b39",
+        "solution_alt1.cpp": "f93b38e8e4520c9cdb4c4cc382149dc54162f04a"
+      },
+      "leetcode/easy/0225-implement-stack-using-queues": {
+        "difficulty": "easy",
+        "README.md": "4aabd328f40d23c929002724ef4b155e94be6636",
+        "solution.cpp": "d4e43074c91cbcee9dc71cd922ea441b90c30bc7"
+      },
+      "leetcode/easy/0234-palindrome-linked-list": {
+        "difficulty": "easy",
+        "README.md": "d0ff81735e3b0954e95dbb5f3473e17b957ed3c5",
+        "solution.cpp": "27ca7a41133b3cc6c01d6b22547eea746061ffdc"
+      },
+      "leetcode/easy/0263-ugly-number": {
+        "difficulty": "easy",
+        "README.md": "94085561ee67a2e0dbe802cd5a898a98e7b4bc62",
+        "solution.cpp": "ff99ce30e6c63acc63b4f64c31f8dc3e0fd45858"
+      },
+      "leetcode/easy/0303-range-sum-query-immutable": {
+        "difficulty": "easy",
+        "README.md": "2577187a16424166815a1d929378f2a7cfd84f80",
+        "solution.cpp": "9072ebba3407f6d36e91eb0e72feabd73b1638ad"
+      },
+      "leetcode/easy/0412-fizz-buzz": {
+        "difficulty": "easy",
+        "Notes.md": "fd87ea2bc892c0acb1b0e242f3536f9c250d6a2a",
+        "README.md": "091788fe718247bf0941821afebab2e8a411324d",
+        "solution.cpp": "03f29e03b78a5f49f6407e19416eec40d1da74be"
+      },
+      "leetcode/easy/0496-next-greater-element-i": {
+        "difficulty": "easy",
+        "README.md": "0ee8a6a4e7b0f2e6fcaee2230e6dc42bc2ad958f",
+        "solution.cpp": "b5a6f84296551f202079eeeb2953d6e1e8d439a2"
+      },
+      "leetcode/easy/0543-diameter-of-binary-tree": {
+        "difficulty": "easy",
+        "README.md": "01039aba67b89e17b9dc84bfe539bbe6704825cc",
+        "solution.cpp": "eb81e02b550c2faca0efd7d454bdc78753ba77db"
+      },
+      "leetcode/easy/0637-average-of-levels-in-binary-tree": {
+        "difficulty": "easy",
+        "README.md": "adf0611db167a4bf21632c0a6872cf8778103a5e",
+        "solution.cpp": "7dfdd244548b34c76ceafbbcda55005c5e79fd5c"
+      },
+      "leetcode/easy/0700-search-in-a-binary-search-tree": {
+        "difficulty": "easy",
+        "README.md": "9eea5b46992dbe6efa6b8a1649f7b08906137550",
+        "solution.cpp": "0b37cbe7a8cfd00a30da52ab7c987d6b94fe4728"
+      },
+      "leetcode/easy/0709-to-lower-case": {
+        "difficulty": "easy",
+        "Notes.md": "e3170ae189f3ab8a50b0470fd6bdd26d927d294a",
+        "README.md": "5b17baf0bcfa28b4e167a3d871153efafcc71025",
+        "solution.cpp": "3172a98786f89ed0dd9c7615832fc0d54c97b328"
+      },
+      "leetcode/easy/0733-flood-fill": {
+        "difficulty": "easy",
+        "Notes.md": "5c8731209251f1b4f6a074209b917c7873728beb",
+        "README.md": "b84de58f5f01c5b70c19e08fa94097d494db0004",
+        "solution.cpp": "12cba35960df1d21fb1c29688436a65bdc196f7f"
+      },
+      "leetcode/easy/1021-remove-outermost-parentheses": {
+        "difficulty": "easy",
+        "Notes.md": "e0bd6b6869bc702c6e874741bc2c8bfbc573574f",
+        "README.md": "2adefbb0613d288e58b52fc7e0cfee877c4b514e",
+        "solution.cpp": "3d071541eb58c0e67211ec71760e500c1b8172ad"
+      },
+      "leetcode/easy/1046-last-stone-weight": {
+        "difficulty": "easy",
+        "README.md": "ba89e0d41d482a6a2cf2fd050d40b6a3a9a872b9",
+        "solution.cpp": "cefb7a0f9bfb1d690a624092e2f0b917610da0e5"
+      },
+      "leetcode/easy/1979-find-greatest-common-divisor-of-array": {
+        "difficulty": "easy",
+        "README.md": "8fe2817e1229a33a34716d4379f207df52596783",
+        "solution.cpp": "4053ae2df71e2026fc4ecbbc1e03e8ec19f9be72"
+      },
+      "leetcode/easy/2089-find-target-indices-after-sorting-array": {
+        "difficulty": "easy",
+        "README.md": "23b34a1b22f31efc76b7cecdc426cfb2a6d2d46d",
+        "solution.cpp": "aaf209f6e56e0b81f204aa84f29f493e35d09354"
+      },
+      "leetcode/easy/2236-root-equals-sum-of-children": {
+        "difficulty": "easy",
+        "README.md": "e930ec11451b273fc535b1cc002d3a8e7047f3e7",
+        "solution.cpp": "cb2449437a8018a72514a4751bc7e99fbd23087c"
+      },
+      "leetcode/easy/2409-count-days-spent-together": {
+        "difficulty": "easy",
+        "README.md": "04fca08d958a4e2316d7cf536d8f89055de3302d",
+        "solution.cpp": "5b337402251654cf1565f9084f3181e68eef2119"
+      },
+      "leetcode/easy/3014-minimum-number-of-pushes-to-type-word-i": {
+        "difficulty": "easy",
+        "README.md": "b52a7228d25040cb70693fa0f5038f238bd65808",
+        "solution.cpp": "34204352ae2a8dc302fdbfac48c46e4b1fb999f5"
+      },
+      "leetcode/easy/3090-maximum-length-substring-with-two-occurrences": {
+        "difficulty": "easy",
+        "README.md": "bc8c8244fe657f0dc7af10bf2d23d1189eb7be96",
+        "solution.cpp": "a1930ad02ea75ce85e5698630faa0eb3ef9c923b"
+      },
+      "leetcode/easy/3471-find-the-largest-almost-missing-integer": {
+        "difficulty": "easy",
+        "README.md": "57aeebf07c712b115361370307822c509779480f",
+        "solution.cpp": "88a67343390730c4ccfd4c2dbeaf79c4a739032e"
+      },
+      "leetcode/easy/3731-find-missing-elements": {
+        "difficulty": "easy",
+        "README.md": "8047e88b65658c9c5528352dd81398bda0bb8845",
+        "solution.cpp": "649fa2707c251d73337227da0349e2cfd5e0b165"
+      },
+      "leetcode/easy/3736-minimum-moves-to-equal-array-elements-iii": {
+        "difficulty": "easy",
+        "README.md": "0d409c0885527322df3eb2f557d9508c89bcc778",
+        "solution.cpp": "dc80b0e5843c3030660b663555f63eaa8bbcee2e"
+      },
+      "leetcode/easy/3963-create-grid-with-exactly-one-path": {
+        "difficulty": "easy",
+        "README.md": "85da2d6827c0f0e0227bbf6bdb825fdff790107e",
+        "solution.cpp": "ac0a60b4f1279912c327b32e9993f08c2fdc378e",
+        "solution_alt1.cpp": "be5c93c190e8529302c1128c86890fc54efaab94"
+      },
+      "leetcode/medium/0022-generate-parentheses": {
+        "difficulty": "medium",
+        "Notes.md": "c00608e871c5eecda9674800f973a984ec846ee4",
+        "README.md": "dc2349c1bfcfd8c4942f97b91154f6ec037b5d6e",
+        "solution.cpp": "f25d9eaadf7aa5bc7702ca2750c913ec4a192f1a"
+      },
+      "leetcode/medium/0034-find-first-and-last-position-of-element-in-sorted-array": {
+        "difficulty": "medium",
+        "README.md": "74733fe05d20211c98373c1532cd4dc59e1009d2",
+        "solution.cpp": "054b90659fcca852d2b0860771b58e24b1f47622"
+      },
+      "leetcode/medium/0038-count-and-say": {
+        "difficulty": "medium",
+        "README.md": "533d98d9697b4532a01c095dc86ffbdf3b2d6dc0",
+        "solution.cpp": "bf9410b05f6abbb7bbb0e928d11c35f1619f68ff"
+      },
+      "leetcode/medium/0039-combination-sum": {
+        "difficulty": "medium",
+        "Notes.md": "70ec6eec737005ba9079cd23d29d80cb903cd77d",
+        "README.md": "06a93c55ec17a3f26b12d0af8a092369fa770120",
+        "solution.cpp": "52687a1deb4c8b2b89873fda12e71a573e309a5e"
+      },
+      "leetcode/medium/0048-rotate-image": {
+        "difficulty": "medium",
+        "README.md": "e329de731fe376597eee96cb6868c7ceb866c8a1",
+        "solution.cpp": "abf8a731cca6dd6041b91c5d33681f63d6fcd6d8"
+      },
+      "leetcode/medium/0050-powx-n": {
+        "difficulty": "medium",
+        "README.md": "acc8f43b4b75c00c884d62d0ecca14084b41ca4f",
+        "solution.cpp": "a73d75cb6b68f708e723c76ddbd0fd25c9f88405"
+      },
+      "leetcode/medium/0056-merge-intervals": {
+        "difficulty": "medium",
+        "README.md": "1e9a6d1da829ee1554b72c02837746e032563e4d",
+        "solution.cpp": "96c404c407707bb4ee298dea691e96763b0f21cb"
+      },
+      "leetcode/medium/0061-rotate-list": {
+        "difficulty": "medium",
+        "Notes.md": "1a3997a93eabef9927da6948a1a74e31cf3cb87c",
+        "README.md": "e1fdcd2ecd322825a8e16769d197681207e69f15",
+        "solution.cpp": "bb7f547e99913c1bc227e8e9f23511d161407446"
+      },
+      "leetcode/medium/0062-unique-paths": {
+        "difficulty": "medium",
+        "README.md": "12bdf3c44ad6317d454564c23a892ec6768b4f55",
+        "solution.cpp": "efaa3d2285f9899150e907c1ed4bc857b36eff33"
+      },
+      "leetcode/medium/0063-unique-paths-ii": {
+        "difficulty": "medium",
+        "README.md": "cbcc453615890ecef26ba6af4a8f8de15137c7b2",
+        "solution.cpp": "03d975b7cab378f2cd9108f0d7c2609ce16d047b"
+      },
+      "leetcode/medium/0072-edit-distance": {
+        "difficulty": "medium",
+        "README.md": "ce75d7c0cdd6f5673a8dd214c729edc8f6e68a54",
+        "solution.cpp": "1c72eeaf3ef9f38961e4f9bf1080b76cb3af425d"
+      },
+      "leetcode/medium/0096-unique-binary-search-trees": {
+        "difficulty": "medium",
+        "README.md": "76aa796227f9fb4778065b4963774b5f8ef91278",
+        "solution.cpp": "3a95049ed66f06d8ae28ff6b7d158971d8a26854"
+      },
+      "leetcode/medium/0098-validate-binary-search-tree": {
+        "difficulty": "medium",
+        "README.md": "c97db5b9ebfc97ea50ab17016048e90ccb4635de",
+        "solution.cpp": "29f22f8ec15d97f4121126ebb502a4f870762e9d"
+      },
+      "leetcode/medium/0099-recover-binary-search-tree": {
+        "difficulty": "medium",
+        "README.md": "363b0d2a82fbd2012aaad0637f7c5d9f454bc4ef",
+        "solution.cpp": "1c68aa4d305e89fd5f12ee57787cb7ff26815ae6"
+      },
+      "leetcode/medium/0102-binary-tree-level-order-traversal": {
+        "difficulty": "medium",
+        "README.md": "77de13c2ad19f6079bc4b2f8616ab9e3f85b10a6",
+        "solution.cpp": "56ee297362018ce35165cc38346df333b81e6ccc"
+      },
+      "leetcode/medium/0103-binary-tree-zigzag-level-order-traversal": {
+        "difficulty": "medium",
+        "README.md": "befb4c1c9c3b77a4e28e0fdc0212f4f509819013",
+        "solution.cpp": "31f57aa0c38c2890e8f659389b4b72ba10d71de1"
+      },
+      "leetcode/medium/0107-binary-tree-level-order-traversal-ii": {
+        "difficulty": "medium",
+        "README.md": "c59f1df88b5ed10414e5e7d60844773856fec9eb",
+        "solution.cpp": "736839a41ade2932e204e35c9fc4decc6b8aa077"
+      },
+      "leetcode/medium/0113-path-sum-ii": {
+        "difficulty": "medium",
+        "Notes.md": "72bd51ec001cd14c5ec33605bae38cc435ec1c99",
+        "README.md": "6a55a86115c9117aad3008f7d5039699c90d17d0",
+        "solution.cpp": "66487ac13f5ac29408e763b209f1d908c8bf7673"
+      },
+      "leetcode/medium/0122-best-time-to-buy-and-sell-stock-ii": {
+        "difficulty": "medium",
+        "README.md": "30f329275a302abbc396702cffb5444a80671825",
+        "solution.cpp": "980f3ec4354ec94b9847f99cf687920a95e81190"
+      },
+      "leetcode/medium/0128-longest-consecutive-sequence": {
+        "difficulty": "medium",
+        "README.md": "0d1de64553fd606f948b1e84feff129e9b976ab1",
+        "solution.cpp": "c3cd89809f9a0760b81973e776aa5aa210fb0522"
+      },
+      "leetcode/medium/0142-linked-list-cycle-ii": {
+        "difficulty": "medium",
+        "Notes.md": "f747a26e16a6dbe41b1576019031bc1c19ee8acd",
+        "README.md": "8caee8ddacff7276a0e703af953df65375c3a6f0",
+        "solution.cpp": "5583883ab7157fb1a6d516961087163b01b06427"
+      },
+      "leetcode/medium/0146-lru-cache": {
+        "difficulty": "medium",
+        "README.md": "55ec5a20515cd87677f2e03811a302d80e8763f7",
+        "solution.cpp": "b4a24f1066eda41c00f11cd31df63a1eb8086064"
+      },
+      "leetcode/medium/0199-binary-tree-right-side-view": {
+        "difficulty": "medium",
+        "README.md": "c7923444ccb19e48d1e553ffc6e7e8b890c1c4dd",
+        "solution.cpp": "baf9e77f7add327be9e41ecf1f3e69162ff634eb"
+      },
+      "leetcode/medium/0200-number-of-islands": {
+        "difficulty": "medium",
+        "Notes.md": "c9325e2d24e3e3bad752ef5a7aae483af8ec0a5b",
+        "README.md": "bab1fa5ee1ef7e27aa4d7975a3c7c6d35e28b8c3",
+        "solution.cpp": "a1d6612f6a6c84f87482e52ed5d17cfda0f6a3c8"
+      },
+      "leetcode/medium/0204-count-primes": {
+        "difficulty": "medium",
+        "README.md": "67bba93d36565e9e171d2915b46e4e2828ec6b61",
+        "solution.cpp": "6fdd98c10099e4806f239d999c5eeac6cf990eab"
+      },
+      "leetcode/medium/0208-implement-trie-prefix-tree": {
+        "difficulty": "medium",
+        "README.md": "42f6cb9d27efad62db19f7253e0375e18a49b939",
+        "solution.cpp": "a44fcd0d531c02626c6f187adf5bc06ea2e5c614"
+      },
+      "leetcode/medium/0209-minimum-size-subarray-sum": {
+        "difficulty": "medium",
+        "README.md": "2406686796288fd0ee5d516b21123a56bf804a95",
+        "solution.cpp": "ae1383a628aef3ca1c6da7c42f11b15fda535fd2"
+      },
+      "leetcode/medium/0213-house-robber-ii": {
+        "difficulty": "medium",
+        "README.md": "cbc8633d191fafeead6bfcaf2cdee7d9d15e70be",
+        "solution.cpp": "7ed268231b6b6ea03c20d93999fffd1b1dcf10b5"
+      },
+      "leetcode/medium/0222-count-complete-tree-nodes": {
+        "difficulty": "medium",
+        "Notes.md": "9256b2693a3aac2bc56e45766eed428010310930",
+        "README.md": "06b2000fff5e737449e3a4b1477dac108060d37d",
+        "solution.cpp": "8ab467b930dd76502830c2379a5612bda934e8bc"
+      },
+      "leetcode/medium/0229-majority-element-ii": {
+        "difficulty": "medium",
+        "README.md": "fe5d1f95f9e814ee45eae9c18355eaf8991aeca7",
+        "solution.cpp": "0c4af5e524624150d31d79b9c922db101ac222c8"
+      },
+      "leetcode/medium/0235-lowest-common-ancestor-of-a-binary-search-tree": {
+        "difficulty": "medium",
+        "README.md": "a4098525c7df80d80dc0c0934dce3d6b7b7cff66",
+        "solution.cpp": "074e16ae7bd9d6e055c26bc32e35339e10769a51"
+      },
+      "leetcode/medium/0236-lowest-common-ancestor-of-a-binary-tree": {
+        "difficulty": "medium",
+        "README.md": "4a94ed2583225dfade60be509e58534f8b4c9aae",
+        "solution.cpp": "5ac8eabf16adcca5ebc04db7c7c135d38fb8bd3a"
+      },
+      "leetcode/medium/0237-delete-node-in-a-linked-list": {
+        "difficulty": "medium",
+        "README.md": "3ec747ecf0fc24bf8fc72d8bc55c36d78be97e22",
+        "solution.cpp": "83216673a8240896d53546a70b0e5375dce51f8b"
+      },
+      "leetcode/medium/0279-perfect-squares": {
+        "difficulty": "medium",
+        "Notes.md": "93faf6bd33a8fb119e82f7ab4f459e1d8de9d8ae",
+        "README.md": "eef564a5f4448067aacf6adb076c462e76db657b",
+        "solution.cpp": "09929e8fac89d1a570c05a4533bd90c94cbb738d"
+      },
+      "leetcode/medium/0287-find-the-duplicate-number": {
+        "difficulty": "medium",
+        "Notes.md": "6cd074dcd3022b087a49e35d698c00df8df83a6e",
+        "README.md": "9dd052813d7f9787a2314a00b04514fb0d6e22f3",
+        "solution.cpp": "da1d1f22c6cb33ca7f59d0695c1de4b97b89bd39"
+      },
+      "leetcode/medium/0307-range-sum-query-mutable": {
+        "difficulty": "medium",
+        "README.md": "e383c6651cdc51d961ee8842a027b7e0559fcb57",
+        "solution.cpp": "343fc64dfb9c514d54917104b96ad84f1903e7f0"
+      },
+      "leetcode/medium/0322-coin-change": {
+        "difficulty": "medium",
+        "README.md": "84c607bb7612ecab97bf2b6310c79a90ac29083c",
+        "solution.cpp": "21c52e8a4d7b0db0b142bd4647540682af800aaa"
+      },
+      "leetcode/medium/0328-odd-even-linked-list": {
+        "difficulty": "medium",
+        "README.md": "e4d3d0973589e9b91624a90ae5e0f95ec8400f0f",
+        "solution.cpp": "0f2de8b25a08cadfd5053a1783b78eb3bc5b13aa"
+      },
+      "leetcode/medium/0347-top-k-frequent-elements": {
+        "difficulty": "medium",
+        "README.md": "da0c9b93be4a014c4db5dd89ce045fddf51273d9",
+        "solution.cpp": "b999f2bd07356c1a54aed308e2f3887ef9d1dbf9"
+      },
+      "leetcode/medium/0355-design-twitter": {
+        "difficulty": "medium",
+        "README.md": "23fb5457f09d663f2b1b01edf0e5667f51942b76",
+        "solution.cpp": "516bd6f84bd41db0984243890ca61dc98357d0d2"
+      },
+      "leetcode/medium/0377-combination-sum-iv": {
+        "difficulty": "medium",
+        "Notes.md": "c673bd3f00930d1e523c1f84245a7f4842760bda",
+        "README.md": "771206f034077c6566c51f89501638abebec76f6",
+        "solution.cpp": "b920b51e13cc91e0c7617b65ab91cdd0b81736a5"
+      },
+      "leetcode/medium/0416-partition-equal-subset-sum": {
+        "difficulty": "medium",
+        "README.md": "f39691a4ce8f6ac6bf0d9de5df5b47ce0a68d9b0",
+        "solution.cpp": "6eddecf8177f61cad4db107d6deb8f89991b8dff"
+      },
+      "leetcode/medium/0429-n-ary-tree-level-order-traversal": {
+        "difficulty": "medium",
+        "README.md": "32ee8f3529b5c4eed6b158d2c488ee445fa34824",
+        "solution.cpp": "aa089546f24c87c108722a64160cef7bf1d14c49"
+      },
+      "leetcode/medium/0462-minimum-moves-to-equal-array-elements-ii": {
+        "difficulty": "medium",
+        "README.md": "cc14c6d26cca8fd75c9c117471b5eca1cd8de3e8",
+        "solution.cpp": "9d06225b80871eb7f3fdf1f443bf93b38448581f"
+      },
+      "leetcode/medium/0518-coin-change-ii": {
+        "difficulty": "medium",
+        "README.md": "efc4fd9b6a94ba1c20acd4d7694fd5f8249692ec",
+        "solution.cpp": "dce8a517008949c9993f0ffbabf5154cbc451466"
+      },
+      "leetcode/medium/0547-number-of-provinces": {
+        "difficulty": "medium",
+        "Notes.md": "2fed9ca43ad587abe9b4c69fd9868ba744099603",
+        "README.md": "58cfeb4266111f1943e5c8152b74076af0faf91b",
+        "solution.cpp": "4d0ba6fd01ed810e4eda3d159d06fc3a8ef2f3a5"
+      },
+      "leetcode/medium/0678-valid-parenthesis-string": {
+        "difficulty": "medium",
+        "Notes.md": "f3cd552dd8be41a12c9ee757edff96643a09acea",
+        "README.md": "ba8706029e8f5e77a5080bf1ff482abd0490f7b1",
+        "solution.cpp": "017dd93cdf22886792db7fd826608f875ca7eadf"
+      },
+      "leetcode/medium/0698-partition-to-k-equal-sum-subsets": {
+        "difficulty": "medium",
+        "README.md": "1e8833b185325c3f551617ddc442a2a3692eb5cc",
+        "solution.cpp": "627ead8001ec8c4bb979cdf7b2d58b60e9814468"
+      },
+      "leetcode/medium/0743-network-delay-time": {
+        "difficulty": "medium",
+        "README.md": "5ea0770bafbbd2d35f1fff027b7b4c0f09498b3b",
+        "solution.cpp": "4ed66fad1ac77f172e1272d137574df83903528d"
+      },
+      "leetcode/medium/0841-keys-and-rooms": {
+        "difficulty": "medium",
+        "Notes.md": "896c93b6b9b53470e0696faf1f16f27c466e5b50",
+        "README.md": "7e1437d136941acf0a2efd0c50e68b9acf8bd0b5",
+        "solution.cpp": "2a8da2fcaeb8e3387423341036241b15eb134898"
+      },
+      "leetcode/medium/0856-score-of-parentheses": {
+        "difficulty": "medium",
+        "README.md": "f8475445392a2e24326f437d3bd7b38bb092ba60",
+        "solution.cpp": "979fa2af13d8b7ae1ae060913a11324fea01f518"
+      },
+      "leetcode/medium/0875-koko-eating-bananas": {
+        "difficulty": "medium",
+        "README.md": "ee235832747aaa19573d872ca46a6e72781c2e94",
+        "solution.cpp": "cca7c6b5bf72008ab1f5739fb1213bdd72a7b0eb"
+      },
+      "leetcode/medium/0877-stone-game": {
+        "difficulty": "medium",
+        "README.md": "a52ac0c527e450ce0e9d7466a96e20263026f51f",
+        "solution.cpp": "fab58e98200ca8a27c31c54177d38f3ff29e733e"
+      },
+      "leetcode/medium/0921-minimum-add-to-make-parentheses-valid": {
+        "difficulty": "medium",
+        "Notes.md": "a9e05cf7a6351c48b110027db99baaeb35486f37",
+        "README.md": "3aeb0b6476885d2b77a9766740d495ae0797cc79",
+        "solution.cpp": "ffcd8f4397583fed21572179960599474d9c652e"
+      },
+      "leetcode/medium/1111-maximum-nesting-depth-of-two-valid-parentheses-strings": {
+        "difficulty": "medium",
+        "Notes.md": "6d8bbb589472b60fbfffaae41df6aeaa62b9d71c",
+        "README.md": "dc1ea0c2a755fdf0ba3f667e559f2a4a22d313df",
+        "solution.cpp": "1cecbfdba5582cbd68f420e5ba68b72af8068c6c"
+      },
+      "leetcode/medium/1161-maximum-level-sum-of-a-binary-tree": {
+        "difficulty": "medium",
+        "README.md": "b237ffabc8cb3972f2716b7d4ac811bc67760393",
+        "solution.cpp": "07998ddd2d991c1a5139de157a00955e855fcf6c"
+      },
+      "leetcode/medium/1254-number-of-closed-islands": {
+        "difficulty": "medium",
+        "README.md": "e539cd50547d5d47caac6e757550e049b7d30421",
+        "solution.cpp": "c721861ffcd5a839014e7ca1d99a8bead4460adf"
+      },
+      "leetcode/medium/2095-delete-the-middle-node-of-a-linked-list": {
+        "difficulty": "medium",
+        "README.md": "f8418b329f0fda2ce6d5683a58bceece0540de99",
+        "solution.cpp": "065db073322aceb80ed570a09e769e9b6a8009e5"
+      },
+      "leetcode/medium/2415-reverse-odd-levels-of-binary-tree": {
+        "difficulty": "medium",
+        "README.md": "3e994d657877102082bdd3417275e97663fc50e2",
+        "solution.cpp": "514fb5a43f61a968e9de688db43ab5b13b9ca2aa"
+      },
+      "leetcode/medium/2498-frog-jump-ii": {
+        "difficulty": "medium",
+        "Notes.md": "2855e954c8d0438136d2b853f48a5bafb90e4abf",
+        "README.md": "d4621ebe49980c717037168accf54942bf336439",
+        "solution.cpp": "86caff0a066519783ac8435218d956039ee2208d"
+      },
+      "leetcode/medium/3551-minimum-swaps-to-sort-by-digit-sum": {
+        "difficulty": "medium",
+        "README.md": "5f14b5b20780a16fe32d9596f5c059df22534c1b",
+        "solution.cpp": "dbbf7cf8244a8798696a49d9df8cea4794530613"
+      },
+      "leetcode/medium/3592-inverse-coin-change": {
+        "difficulty": "medium",
+        "Notes.md": "3cc1313311707d12040168ad3b93b2d5b4c5136d",
+        "README.md": "1d1257cdff9ef0dcfec2ca1cdf13a9a2e7ecc910",
+        "solution.cpp": "d175fb67844143a46d0ae0fe210148b4f0f6df4c"
+      },
+      "leetcode/medium/3702-longest-subsequence-with-non-zero-bitwise-xor": {
+        "difficulty": "medium",
+        "README.md": "302357862b413c671c3b5c752086a76b4560997e",
+        "solution.cpp": "0fc4b194b18909e49310f30bbfc0109802b3e81c"
+      },
+      "leetcode/medium/3723-maximize-sum-of-squares-of-digits": {
+        "difficulty": "medium",
+        "README.md": "cdcdcb97df41f4022ecc6e9bd3c2f8dcfef86d4c",
+        "solution.cpp": "8be5ab710530307dc2700d379e97336a7e1d6734"
+      },
+      "leetcode/medium/3727-maximum-alternating-sum-of-squares": {
+        "difficulty": "medium",
+        "README.md": "0a9e0d1d7886c795bd18537fbd182354e9bf4fc1",
+        "solution.cpp": "f402ba568d4a6502b777821dfc1b707443f1fab3"
+      },
+      "leetcode/medium/3863-minimum-operations-to-sort-a-string": {
+        "difficulty": "medium",
+        "README.md": "82e4ee30cc9d205ef00ceac29316183fd3cfbac0",
+        "solution.cpp": "58347b92e2c70b35c23fc092182f0615390504a9"
+      },
+      "leetcode/medium/3942-minimum-operations-to-sort-a-permutation": {
+        "difficulty": "medium",
+        "README.md": "df5882e329c8f80f9f35ee58f0113b3048127c39",
+        "solution.cpp": "ac018f5c214c200d42f7da7d5b87490ab75f94ae"
+      },
+      "leetcode/hard/0032-longest-valid-parentheses": {
+        "difficulty": "hard",
+        "README.md": "b862a98c7ec56a2c1c8e4a089a232fa0c73dd225",
+        "solution.cpp": "ed5d868a246dc6409f6a510458cc9b209f631410"
+      },
+      "leetcode/hard/0042-trapping-rain-water": {
+        "difficulty": "hard",
+        "README.md": "0184d08acfe745848ea3c7f7b5a2c39d2c62b8f6",
+        "solution.cpp": "1caa29441e0c8b019929e815f218f7a62b8fa4a9"
+      },
+      "leetcode/hard/0239-sliding-window-maximum": {
+        "difficulty": "hard",
+        "README.md": "868dab987a7b4461933f99b1329eeac7ff3789f2",
+        "solution.cpp": "04e21680a9d4feb88c43e82e6fae8227a67015d3"
+      },
+      "leetcode/hard/0301-remove-invalid-parentheses": {
+        "difficulty": "hard",
+        "Notes.md": "4341d6e38b1cb0d29c8caf765666dd0894207fd8",
+        "README.md": "0fae259fa7a7493f051af6c90f736a222bb0ca14",
+        "solution.cpp": "ffd6dcd308c6c2e5db3c92c3882b6ff50f4cad33"
+      },
+      "leetcode/hard/0992-subarrays-with-k-different-integers": {
+        "difficulty": "hard",
+        "README.md": "9ecfa2c09eac050d6874cb7996ec88d79fe99436",
+        "solution.cpp": "65453a0a3fafb9bb63e3c2c411c77ec984bb583e"
+      },
+      "leetcode/hard/2897-apply-operations-on-array-to-maximize-sum-of-squares": {
+        "difficulty": "hard",
+        "Notes.md": "8a1545ad2c4e6a3fac40738c60019850faaf309c",
+        "README.md": "f04497d01f1b383b64661c0a43e07a64d2d39e8e",
+        "solution.cpp": "cc075ae6f924c9c917ec9b88b3193455871057b4"
+      },
+      "leetcode/hard/2916-subarrays-distinct-element-sum-of-squares-ii": {
+        "difficulty": "hard",
+        "README.md": "40ca7a003c09791502258bb8f90593f2e3a89cc1",
+        "solution.cpp": "2864a365b26e71e3af3f3626921c59b750a677f3"
+      },
+      "leetcode/hard/3505-minimum-operations-to-make-elements-within-k-subarrays-equal": {
+        "difficulty": "hard",
+        "README.md": "20f46cc3cfa24ee6edc0bad1c9e98e9f74310a9f",
+        "solution.cpp": "3ecaed990b974d8572cebfa126be4c8129dbb50d"
+      },
+      "leetcode/hard/3886-sum-of-sortable-integers": {
+        "difficulty": "hard",
+        "README.md": "47586f2cd0a99d61a1566c38930f5c20454e8550",
+        "solution.cpp": "82c5498cd836568303881a637ca5f5ad823f8205"
+      }
+    }
+  }
+}
